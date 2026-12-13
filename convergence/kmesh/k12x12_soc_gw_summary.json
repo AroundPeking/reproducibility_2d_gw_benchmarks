@@ -1,0 +1,72 @@
+{
+  "tag": "k12x12",
+  "nk": 121,
+  "nbands": 154,
+  "nocc": 26,
+  "hs_index_1based": {
+    "Gamma": 1,
+    "K": 41,
+    "M": 81
+  },
+  "KS": {
+    "nan_count": 0,
+    "VBM": -1.9667,
+    "CBM": -0.37235,
+    "indirect_gap": 1.59435,
+    "direct_gap_Gamma": 2.72955,
+    "direct_gap_K": 1.59435,
+    "direct_gap_M": 2.82637,
+    "dso_valence_K": 0.14790999999999999,
+    "dso_conduction_K": 0.003060000000000007,
+    "k_of_VBM": 41,
+    "k_of_CBM": 41
+  },
+  "EXX": {
+    "nan_count": 0,
+    "VBM": -2.3811,
+    "CBM": 3.64182,
+    "indirect_gap": 6.02292,
+    "direct_gap_Gamma": 8.29034,
+    "direct_gap_K": 6.02292,
+    "direct_gap_M": 9.32348,
+    "dso_valence_K": 0.33804999999999996,
+    "dso_conduction_K": 0.08702999999999994,
+    "k_of_VBM": 41,
+    "k_of_CBM": 41
+  },
+  "GW": {
+    "nan_count": 7,
+    "VBM": -1.91382,
+    "CBM": 0.41638,
+    "indirect_gap": 2.3302,
+    "direct_gap_Gamma": 3.49742,
+    "direct_gap_K": 2.3302,
+    "direct_gap_M": 3.8711200000000003,
+    "dso_valence_K": 0.14342999999999972,
+    "dso_conduction_K": 0.006210000000000049,
+    "k_of_VBM": 41,
+    "k_of_CBM": 41
+  },
+  "kgrid_qp": {
+    "rows": 22176,
+    "k_points": 144,
+    "ReSigc_absmax_all": 501.94909,
+    "ReSigc_nonzero_fraction": 1.0,
+    "ReSigc_absmax_bands1-40": 14.31706,
+    "e_fermi_table": null
+  },
+  "cp2k_tzv2p": {
+    "KS_K": 1.602,
+    "GW_K": 2.35,
+    "KS_Gamma": 2.698,
+    "KS_M": 2.858,
+    "GW_Gamma": 3.487,
+    "GW_M": 3.83,
+    "dso_K": 0.15
+  },
+  "nosoc_abacus_mod3_k12": {
+    "KS": 1.6656,
+    "EXX": 6.2481,
+    "GW": 2.4099
+  }
+}

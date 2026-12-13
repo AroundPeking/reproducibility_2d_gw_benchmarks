@@ -1,0 +1,14 @@
+dir,system,a_A,b_A,gamma_deg,Lz_A,pseudopotential,valence_nao,abf_spdf,k_mesh,soc,pbe_gap_eV,gw_gap_eV,me_m0,mh_m0
+01_mos2,MoS2,3.184,3.184,120,25.0,GTH-SOC,"Mo 4s2p2d1f (10), S 2s2p2d1f (10)","Mo 8s6p7d5f5g4h3i1j1k, S 7s7p7d6f6g5h4i1j1k",12x12 (21x21 SOC),yes,1.594,2.355,0.419,0.513
+02_mose2,MoSe2,3.32,3.32,120,25.0,GTH-SOC,"Mo 6s3p3d2f (8), Se 3s3p3d2f (8)","Mo 12s7p7d6f5g4h3i, Se 12s6p5d5f5g4h3i",12x12,yes,1.326,1.967,0.50,0.50
+03_ws2,WS2,3.186,3.186,120,25.0,GTH-SOC,"W 6s3p3d2f (8), S 2s2p2d1f (10)","W 12s7p6d6f5g4h3i, S 12s5p5d4f4g2h2i1j",12x12,yes,1.524,2.461,0.36,0.35
+04_wse2,WSe2,3.319,3.319,120,25.0,GTH-SOC,"W 6s3p3d2f (8), Se 3s3p3d2f (8)","W 12s7p6d6f5g4h3i, Se 12s6p5d5f5g4h3i",12x12,yes,1.248,1.909,0.40,0.33
+05_hbn,h-BN,2.504,2.504,120,20.0,GTH-SR,"B 3s3p2d (10), N 3s3p2d (10)","B 12s8p8d6f5g4h1i, N 12s9p8d6f5g3h",12x12 (18x18 SR),no,4.688,6.994,0.92,0.56
+06_phosphorene,phosphorene,4.631,3.306,90,20.0,GTH-SOC,P 2s2p1d (10),P 12s6p6d4f3g2h2i,10x14,yes,0.923,2.1,0.25/1.18,0.20/3.62
+07_tis3,TiS3,5.031,3.419,90,20.69,GTH-SOC,"Ti 4s2p2d1f (10), S 2s2p2d1f (10)","Ti 12s8p8d7f6g5h4i2j, S 7s7p7d6f6g5h4i1j1k",8x12,yes,0.28,1.481,1.21/0.34,0.22/1.00
+08_gete,GeTe,4.238,4.382,90,20.0,GTH-SOC,"Ge 2s2p1d (10), Te 2s2p2d1f (10)","Ge 12s6p4d4f3g2h1i, Te 12s7p6d5f5g4h4i2j",12x12,yes,0.817,1.25,0.16/0.30,0.40/0.06
+09_snse,SnSe,4.411,4.285,90,17.11,GTH-SOC,"Sn 2s2p1d (10), Se 2s2p2d1f (10)","Sn 12s6p4d3f3g2h1i, Se 12s7p6d6f5g4h4i2j",12x12,yes,0.581,1.135,0.21/0.10,0.09/0.12
+10_inse,InSe,4.085,4.085,120,20.36,GTH-SOC,"In 2s2p2d1f (10), Se 2s2p2d1f (10)","In 12s7p7d7f6g5h4i2j, Se 12s7p6d6f5g4h4i2j",12x12,yes,1.265,2.387,0.15,10.92/2.46
+11_gate,GaTe,4.13,4.13,120,20.02,GTH-SOC,"Ga 2s2p2d1f (10), Te 2s2p2d1f (10)","Ga 12s7p7d7f7g5h4i2j, Te 12s7p6d5f5g4h4i2j",12x12,yes,1.183,2.135,0.18/0.13,0.12
+12_in2se3,In2Se3,4.096,4.096,120,36.37,GTH-SOC,"In 2s2p2d1f (10), Se 2s2p2d1f (10)","In 12s7p7d7f6g5h4i2j, Se 12s7p6d6f5g4h4i2j",12x12,yes,0.763,1.533,0.15,0.38
+13_cuinp2se6,CuInP2Se6,6.503,6.501,120,33.47,PseudoDojo-FR,"Cu 4s2p2d1f, In/Se 2s2p2d1f, P 2s2p1d (all 8)","Cu 12s6p5d5f3g2h1i, In 12s4p5d4f4g2h1i, P 12s5p5d3f2g, Se 12s5p5d4f5g2h1i",8x8,yes,0.879,1.864,0.23,0.28

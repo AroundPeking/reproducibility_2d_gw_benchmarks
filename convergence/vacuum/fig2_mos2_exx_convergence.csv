@@ -1,0 +1,15 @@
+panel,method,k_mesh,Lz_A,exx_gap_eV
+a_vacuum,2D_Ewald,12x12,20.0,6.24808
+a_vacuum,2D_Ewald,12x12,25.0,6.24808
+a_vacuum,2D_Ewald,12x12,30.0,6.24807
+a_vacuum,2D_Ewald,12x12,50.0,6.24806
+a_vacuum,2D_Ewald,12x12,80.0,6.24807
+a_vacuum,3D_Ewald,12x12,20.0,6.23754
+a_vacuum,3D_Ewald,12x12,30.0,6.26710
+a_vacuum,3D_Ewald,12x12,50.0,6.27396
+a_vacuum,3D_Ewald,12x12,80.0,6.27430
+b_kmesh,2D_Ewald,12x12,25.0,6.24808
+b_kmesh,2D_Ewald,15x15,25.0,6.23238
+b_kmesh,2D_Ewald,18x18,25.0,6.22568
+b_kmesh,2D_Ewald,21x21,25.0,6.22234
+b_kmesh,2D_Ewald,24x24,25.0,6.22049

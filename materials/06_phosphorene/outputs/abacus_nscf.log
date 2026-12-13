@@ -1,0 +1,568 @@
+                                                                                     
+                              ABACUS v3.11.0-beta10
+
+               Atomic-orbital Based Ab-initio Computation at UStc                    
+
+                     Website: http://abacus.ustc.edu.cn/                             
+               Documentation: https://abacus.deepmodeling.com/                       
+                  Repository: https://github.com/abacusmodeling/abacus-develop       
+                              https://github.com/deepmodeling/abacus-develop         
+                      Commit: unknown
+
+    Start Time is Fri Dec  4 08:22:07 2026
+                                                                                     
+ ------------------------------------------------------------------------------------
+
+ READING GENERAL INFORMATION
+                           global_out_dir = OUT.ABACUS/
+                           global_in_card = INPUT
+                               pseudo_dir = ./
+                              orbital_dir = ./
+                                    DRANK = 1
+                                    DSIZE = 1
+                                   DCOLOR = 1
+                                    GRANK = 1
+                                    GSIZE = 1
+
+ #ENERGY SOLVER# ksdft_lcao
+ RUNNING WITH DEVICE  : CPU / AMD EPYC 9755 128-Core Processor (x2)
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ |                        #Setup Unitcell#                            |
+ | From the input file and the structure file we know the number of   |
+ | different elments in this unitcell, then we list the detail        |
+ | information for each element, especially the zeta and polar atomic |
+ | orbital number for each element. The total atom number is counted. |
+ | We calculate the nearest atom distance for each atom and show the  |
+ | Cartesian and Direct coordinates for each atom. We list the file   |
+ | address for atomic orbitals. The volume and the lattice vectors    |
+ | in real and reciprocal space is also shown.                        |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+ READING UNITCELL INFORMATION
+                       Number of elements = 1
+                  Lattice constant (Bohr) = 1.88972
+              Lattice constant (Angstrom) = 0.999994
+
+ READING ATOM TYPE 1
+                               Atom label = P
+                      L=0, number of zeta = 2
+                      L=1, number of zeta = 2
+                      L=2, number of zeta = 1
+                      L=3, number of zeta = 0
+            Number of atoms for this type = 4
+              Magnetization for this type = [ 0, 0, 0 ]
+          Autoset magnetism for this atom = [ 1, 1, 1 ]
+          Autoset magnetism for this atom = [ 1, 1, 1 ]
+          Autoset magnetism for this atom = [ 1, 1, 1 ]
+          Autoset magnetism for this atom = [ 1, 1, 1 ]
+
+                        TOTAL ATOM NUMBER = 4
+
+ CARTESIAN COORDINATES ( UNIT =      1.88971620 Bohr )
+ atom                  x                  y                  z     mag
+    P     0.040000000004     0.000000000000     7.499999999987  1.7321
+    P     0.859999999997     0.000000000000     9.610000000013  1.7321
+    P     2.359999999999     1.650000000003     9.610000000013  1.7321
+    P     3.180000000001     1.650000000003     7.499999999987  1.7321
+
+ ATOMIC VELOCITIES
+ atom                 vx                 vy                 vz
+    P                  0                  0                  0
+    P                  0                  0                  0
+    P                  0                  0                  0
+    P                  0                  0                  0
+
+                     Cell volume (Bohr^3) = 1767.74
+                        Cell volume (A^3) = 261.951
+
+ Lattice vectors: (Cartesian coordinate: in unit of a_0)
+               +4.631                  +0                  +0
+                   +0              +3.306                  +0
+                   +0                  +0              +17.11
+ Reciprocal vectors: (Cartesian coordinate: in unit of 2 pi/a_0)
+            +0.215936                  +0                  +0
+                   +0            +0.30248                  -0
+                   +0                  +0          +0.0584454
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ |                 #Read Pseudopotentials Files#                      |
+ | ABACUS supports norm-conserving (NC) pseudopotentials for both     |
+ | plane wave basis set and numerical atomic orbital basis set.       |
+ | In addition, ABACUS supports ultrasoft pseudopotentials (USPP)     |
+ | for plane wave basis set.                                          |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+                PAO radial cut off (Bohr) = 15
+
+                     Pseudopotential file = P-GTH-SOC-PBE-q5-cp2k-default-grid.upf
+                     Pseudopotential type = NC
+          Exchange-correlation functional = PBE
+                 Nonlocal core correction = 0
+                        Valence electrons = 5
+                                     Lmax = 1
+                           Number of zeta = 3
+                     Number of projectors = 6
+                           L of projector = 0
+                           L of projector = 0
+                           L of projector = 1
+                           L of projector = 1
+                           L of projector = 1
+                           L of projector = 1
+         Number of pseudo atomic orbitals = 32
+             Electron number of element P = 5
+       Total electron number of element P = 20
+          Autoset the number of electrons = 20
+               Occupied electronic states = 20
+                 Number of basis (NLOCAL) = 104
+     Number of electronic states (NBANDS) = 104
+ XC:	gga_x_pbe	gga_c_pbe	
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ |           #Setup Plane Waves of Charge/Potential#                  |
+ | Use the kinetic energy cutoff and the lattice vectors to generate  |
+ | the dimensions of FFT grid, which is used to represent the charge  |
+ | density or potential. If USPP is used, a double grid technique     |
+ | is applied.                                                        |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+ SETUP PLANE WAVES FOR CHARGE/POTENTIAL
+  Energy cutoff for charge/potential (Ry) = 440
+            FFT grid for charge/potential = [ 60, 45, 216 ]
+           Number of FFT grids this proc. = 583200
+                Division for big FFT grid = [ 5, 5, 4 ]
+      FFT (big) grid for charge/potential = [ 12, 9, 54 ]
+     Number of FFT (big) grids this proc. = 5832
+                    Number of plane waves = 275333
+        Number of sticks on FFT x-y plane = 1903
+
+ PARALLEL PW FOR CHARGE/POTENTIAL
+     PROC   COLUMNS(POT)             PW
+        1           1903         275333
+ --------------- SUM -------------------
+        1           1903         275333
+
+                            Number of |g| = 36814
+                                  Max |g| = 39.7994
+                                  Min |g| = 0
+ DONE : SETUP UNITCELL Time : 0.27349 (SEC)
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ |                       #Setup K-points#                             |
+ | We setup the k-points according to input parameters.               |
+ | The reduced k-points are set according to symmetry operations.     |
+ | We treat the spin as another set of k-points.                      |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+
+ SETUP K-POINTS
+                                    nspin = 4
+                                   nkstot = 61
+ K-POINTS DIRECT COORDINATES
+ KPOINTS    DIRECT_X    DIRECT_Y    DIRECT_Z  WEIGHT
+       1  0.00000000  0.00000000  0.00000000  1.0000
+       2  0.02500000  0.00000000  0.00000000  1.0000
+       3  0.05000000  0.00000000  0.00000000  1.0000
+       4  0.07500000  0.00000000  0.00000000  1.0000
+       5  0.10000000  0.00000000  0.00000000  1.0000
+       6  0.12500000  0.00000000  0.00000000  1.0000
+       7  0.15000000  0.00000000  0.00000000  1.0000
+       8  0.17500000  0.00000000  0.00000000  1.0000
+       9  0.20000000  0.00000000  0.00000000  1.0000
+      10  0.22500000  0.00000000  0.00000000  1.0000
+      11  0.25000000  0.00000000  0.00000000  1.0000
+      12  0.27500000  0.00000000  0.00000000  1.0000
+      13  0.30000000  0.00000000  0.00000000  1.0000
+      14  0.32500000  0.00000000  0.00000000  1.0000
+      15  0.35000000  0.00000000  0.00000000  1.0000
+      16  0.37500000  0.00000000  0.00000000  1.0000
+      17  0.40000000  0.00000000  0.00000000  1.0000
+      18  0.42500000  0.00000000  0.00000000  1.0000
+      19  0.45000000  0.00000000  0.00000000  1.0000
+      20  0.47500000  0.00000000  0.00000000  1.0000
+      21  0.50000000  0.00000000  0.00000000  1.0000
+      22  0.49166500  0.01666500  0.00000000  1.0000
+      23  0.48333000  0.03333000  0.00000000  1.0000
+      24  0.47499500  0.04999500  0.00000000  1.0000
+      25  0.46666000  0.06666000  0.00000000  1.0000
+      26  0.45832500  0.08332500  0.00000000  1.0000
+      27  0.44999000  0.09999000  0.00000000  1.0000
+      28  0.44165500  0.11665500  0.00000000  1.0000
+      29  0.43332000  0.13332000  0.00000000  1.0000
+      30  0.42498500  0.14998500  0.00000000  1.0000
+      31  0.41665000  0.16665000  0.00000000  1.0000
+      32  0.40831500  0.18331500  0.00000000  1.0000
+      33  0.39998000  0.19998000  0.00000000  1.0000
+      34  0.39164500  0.21664500  0.00000000  1.0000
+      35  0.38331000  0.23331000  0.00000000  1.0000
+      36  0.37497500  0.24997500  0.00000000  1.0000
+      37  0.36664000  0.26664000  0.00000000  1.0000
+      38  0.35830500  0.28330500  0.00000000  1.0000
+      39  0.34997000  0.29997000  0.00000000  1.0000
+      40  0.34163500  0.31663500  0.00000000  1.0000
+      41  0.33330000  0.33330000  0.00000000  1.0000
+      42  0.31663500  0.31663500  0.00000000  1.0000
+      43  0.29997000  0.29997000  0.00000000  1.0000
+      44  0.28330500  0.28330500  0.00000000  1.0000
+      45  0.26664000  0.26664000  0.00000000  1.0000
+      46  0.24997500  0.24997500  0.00000000  1.0000
+      47  0.23331000  0.23331000  0.00000000  1.0000
+      48  0.21664500  0.21664500  0.00000000  1.0000
+      49  0.19998000  0.19998000  0.00000000  1.0000
+      50  0.18331500  0.18331500  0.00000000  1.0000
+      51  0.16665000  0.16665000  0.00000000  1.0000
+      52  0.14998500  0.14998500  0.00000000  1.0000
+      53  0.13332000  0.13332000  0.00000000  1.0000
+      54  0.11665500  0.11665500  0.00000000  1.0000
+      55  0.09999000  0.09999000  0.00000000  1.0000
+      56  0.08332500  0.08332500  0.00000000  1.0000
+      57  0.06666000  0.06666000  0.00000000  1.0000
+      58  0.04999500  0.04999500  0.00000000  1.0000
+      59  0.03333000  0.03333000  0.00000000  1.0000
+      60  0.01666500  0.01666500  0.00000000  1.0000
+      61  0.00000000  0.00000000  0.00000000  1.0000
+
+
+       Number of k-points in this process = 61
+       Minimum distributed k-point number = 61
+
+ K-POINTS CARTESIAN COORDINATES
+ KPOINTS CARTESIAN_X CARTESIAN_Y CARTESIAN_Z  WEIGHT
+       1  0.00000000  0.00000000  0.00000000  0.0164
+       2  0.00539840  0.00000000  0.00000000  0.0164
+       3  0.01079680  0.00000000  0.00000000  0.0164
+       4  0.01619521  0.00000000  0.00000000  0.0164
+       5  0.02159361  0.00000000  0.00000000  0.0164
+       6  0.02699201  0.00000000  0.00000000  0.0164
+       7  0.03239041  0.00000000  0.00000000  0.0164
+       8  0.03778881  0.00000000  0.00000000  0.0164
+       9  0.04318722  0.00000000  0.00000000  0.0164
+      10  0.04858562  0.00000000  0.00000000  0.0164
+      11  0.05398402  0.00000000  0.00000000  0.0164
+      12  0.05938242  0.00000000  0.00000000  0.0164
+      13  0.06478082  0.00000000  0.00000000  0.0164
+      14  0.07017923  0.00000000  0.00000000  0.0164
+      15  0.07557763  0.00000000  0.00000000  0.0164
+      16  0.08097603  0.00000000  0.00000000  0.0164
+      17  0.08637443  0.00000000  0.00000000  0.0164
+      18  0.09177284  0.00000000  0.00000000  0.0164
+      19  0.09717124  0.00000000  0.00000000  0.0164
+      20  0.10256964  0.00000000  0.00000000  0.0164
+      21  0.10796804  0.00000000  0.00000000  0.0164
+      22  0.10616821  0.00504083  0.00000000  0.0164
+      23  0.10436839  0.01008167  0.00000000  0.0164
+      24  0.10256856  0.01512250  0.00000000  0.0164
+      25  0.10076873  0.02016334  0.00000000  0.0164
+      26  0.09896891  0.02520417  0.00000000  0.0164
+      27  0.09716908  0.03024501  0.00000000  0.0164
+      28  0.09536925  0.03528584  0.00000000  0.0164
+      29  0.09356942  0.04032668  0.00000000  0.0164
+      30  0.09176960  0.04536751  0.00000000  0.0164
+      31  0.08996977  0.05040835  0.00000000  0.0164
+      32  0.08816994  0.05544918  0.00000000  0.0164
+      33  0.08637011  0.06049002  0.00000000  0.0164
+      34  0.08457029  0.06553085  0.00000000  0.0164
+      35  0.08277046  0.07057169  0.00000000  0.0164
+      36  0.08097063  0.07561252  0.00000000  0.0164
+      37  0.07917081  0.08065336  0.00000000  0.0164
+      38  0.07737098  0.08569419  0.00000000  0.0164
+      39  0.07557115  0.09073503  0.00000000  0.0164
+      40  0.07377132  0.09577586  0.00000000  0.0164
+      41  0.07197150  0.10081670  0.00000000  0.0164
+      42  0.06837292  0.09577586  0.00000000  0.0164
+      43  0.06477435  0.09073503  0.00000000  0.0164
+      44  0.06117577  0.08569419  0.00000000  0.0164
+      45  0.05757720  0.08065336  0.00000000  0.0164
+      46  0.05397862  0.07561252  0.00000000  0.0164
+      47  0.05038005  0.07057169  0.00000000  0.0164
+      48  0.04678147  0.06553085  0.00000000  0.0164
+      49  0.04318290  0.06049002  0.00000000  0.0164
+      50  0.03958432  0.05544918  0.00000000  0.0164
+      51  0.03598575  0.05040835  0.00000000  0.0164
+      52  0.03238717  0.04536751  0.00000000  0.0164
+      53  0.02878860  0.04032668  0.00000000  0.0164
+      54  0.02519002  0.03528584  0.00000000  0.0164
+      55  0.02159145  0.03024501  0.00000000  0.0164
+      56  0.01799287  0.02520417  0.00000000  0.0164
+      57  0.01439430  0.02016334  0.00000000  0.0164
+      58  0.01079572  0.01512250  0.00000000  0.0164
+      59  0.00719715  0.01008167  0.00000000  0.0164
+      60  0.00359857  0.00504083  0.00000000  0.0164
+      61  0.00000000  0.00000000  0.00000000  0.0164
+
+
+ K-POINTS DIRECT COORDINATES
+ KPOINTS    DIRECT_X    DIRECT_Y    DIRECT_Z  WEIGHT
+       1  0.00000000  0.00000000  0.00000000  0.0164
+       2  0.02500000  0.00000000  0.00000000  0.0164
+       3  0.05000000  0.00000000  0.00000000  0.0164
+       4  0.07500000  0.00000000  0.00000000  0.0164
+       5  0.10000000  0.00000000  0.00000000  0.0164
+       6  0.12500000  0.00000000  0.00000000  0.0164
+       7  0.15000000  0.00000000  0.00000000  0.0164
+       8  0.17500000  0.00000000  0.00000000  0.0164
+       9  0.20000000  0.00000000  0.00000000  0.0164
+      10  0.22500000  0.00000000  0.00000000  0.0164
+      11  0.25000000  0.00000000  0.00000000  0.0164
+      12  0.27500000  0.00000000  0.00000000  0.0164
+      13  0.30000000  0.00000000  0.00000000  0.0164
+      14  0.32500000  0.00000000  0.00000000  0.0164
+      15  0.35000000  0.00000000  0.00000000  0.0164
+      16  0.37500000  0.00000000  0.00000000  0.0164
+      17  0.40000000  0.00000000  0.00000000  0.0164
+      18  0.42500000  0.00000000  0.00000000  0.0164
+      19  0.45000000  0.00000000  0.00000000  0.0164
+      20  0.47500000  0.00000000  0.00000000  0.0164
+      21  0.50000000  0.00000000  0.00000000  0.0164
+      22  0.49166500  0.01666500  0.00000000  0.0164
+      23  0.48333000  0.03333000  0.00000000  0.0164
+      24  0.47499500  0.04999500  0.00000000  0.0164
+      25  0.46666000  0.06666000  0.00000000  0.0164
+      26  0.45832500  0.08332500  0.00000000  0.0164
+      27  0.44999000  0.09999000  0.00000000  0.0164
+      28  0.44165500  0.11665500  0.00000000  0.0164
+      29  0.43332000  0.13332000  0.00000000  0.0164
+      30  0.42498500  0.14998500  0.00000000  0.0164
+      31  0.41665000  0.16665000  0.00000000  0.0164
+      32  0.40831500  0.18331500  0.00000000  0.0164
+      33  0.39998000  0.19998000  0.00000000  0.0164
+      34  0.39164500  0.21664500  0.00000000  0.0164
+      35  0.38331000  0.23331000  0.00000000  0.0164
+      36  0.37497500  0.24997500  0.00000000  0.0164
+      37  0.36664000  0.26664000  0.00000000  0.0164
+      38  0.35830500  0.28330500  0.00000000  0.0164
+      39  0.34997000  0.29997000  0.00000000  0.0164
+      40  0.34163500  0.31663500  0.00000000  0.0164
+      41  0.33330000  0.33330000  0.00000000  0.0164
+      42  0.31663500  0.31663500  0.00000000  0.0164
+      43  0.29997000  0.29997000  0.00000000  0.0164
+      44  0.28330500  0.28330500  0.00000000  0.0164
+      45  0.26664000  0.26664000  0.00000000  0.0164
+      46  0.24997500  0.24997500  0.00000000  0.0164
+      47  0.23331000  0.23331000  0.00000000  0.0164
+      48  0.21664500  0.21664500  0.00000000  0.0164
+      49  0.19998000  0.19998000  0.00000000  0.0164
+      50  0.18331500  0.18331500  0.00000000  0.0164
+      51  0.16665000  0.16665000  0.00000000  0.0164
+      52  0.14998500  0.14998500  0.00000000  0.0164
+      53  0.13332000  0.13332000  0.00000000  0.0164
+      54  0.11665500  0.11665500  0.00000000  0.0164
+      55  0.09999000  0.09999000  0.00000000  0.0164
+      56  0.08332500  0.08332500  0.00000000  0.0164
+      57  0.06666000  0.06666000  0.00000000  0.0164
+      58  0.04999500  0.04999500  0.00000000  0.0164
+      59  0.03333000  0.03333000  0.00000000  0.0164
+      60  0.01666500  0.01666500  0.00000000  0.0164
+      61  0.00000000  0.00000000  0.00000000  0.0164
+
+ DONE : INIT K-POINTS Time : 0.28982 (SEC)
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ | Setup charge mixing parameters                                     |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+                              mixing_type = broyden
+                              mixing_beta = 0.4
+                               mixing_gg0 = 1
+                           mixing_gg0_min = 0.1
+                          mixing_beta_mag = 1.6
+                           mixing_gg0_mag = 0
+                              mixing_ndim = 8
+
+ *** Memory Allocation Warning ***  PW_B_K::gcar 48.1947 MB
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ |              #Setup Plane Waves of Wave Functions#                 |
+ | Use the kinetic energy cutoff and the lattice vectors to generate  |
+ | the dimensions of FFT grid, which is used to represent the wave    |
+ | functions of electrons.                                            |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+ SETUP PLANE WAVES FOR WAVE FUNCTIONS
+     Energy cutoff for wavefunc (unit:Ry) = 110
+              FFT grid for wave functions = [ 60, 45, 216 ]
+              Number of total plane waves = 38683
+        Number of sticks on FFT x-y plane = 515
+
+ PARALLEL PW FOR WAVE FUNCTIONS
+     PROC   COLUMNS(POT)             PW
+        1            515          38683
+ --------------- sum -------------------
+        1            515          38683
+ DONE : INIT PLANEWAVE Time : 0.438996 (SEC)
+
+                                 init_chg = file
+ Read electron density from file
+ Find the file OUT.ABACUS/chgs1.cube , try to read it.
+ Read electron density from file: OUT.ABACUS/chgs1.cube
+ Find the file OUT.ABACUS/chgs2.cube , try to read it.
+ Read electron density from file: OUT.ABACUS/chgs2.cube
+ Find the file OUT.ABACUS/chgs3.cube , try to read it.
+ Read electron density from file: OUT.ABACUS/chgs3.cube
+ Find the file OUT.ABACUS/chgs4.cube , try to read it.
+ Read electron density from file: OUT.ABACUS/chgs4.cube
+
+ *** Memory Allocation Warning ***  ORB::Jl(x) 24.1254 MB
+ SET NONLOCAL PSEUDOPOTENTIAL PROJECTORS FOR ELEMENT P
+ Max number of nonlocal projectors (all elements) = 6
+ DONE : CHARGE Time : 0.848332 (SEC)
+
+ DONE : POTENTIALS Time : 0.865525 (SEC)
+
+ ================================================================
+ NONSELF-CONSISTENT
+ ================================================================
+
+
+ >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+ |                                                                    |
+ |                    #Search Adjacent Atoms#                         |
+ | Set the adjacent atoms for each atom and set the periodic boundary |
+ | condition for the atoms on real space FFT grid. For k-dependent    |
+ | algorithm, we also need to set the sparse H and S matrix element   |
+ | for each atom.                                                     |
+ |                                                                    |
+ <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+ SETUP SEARCHING RADIUS
+         Orbital max radius cutoff (Bohr) = 10
+  Nonlocal proj. max radius cutoff (Bohr) = 3.51
+                     Search radius (Bohr) = 27
+ SEARCH ADJACENT ATOMS
+                  searching radius (Bohr) = 27
+          Radius (unit: lattice constant) = 14.3
+                      Max number of cells = [ 5, 6, 2 ]
+                      Min number of cells = [ 4, 5, 1 ]
+                 Min coordinates of atoms = [ -18.5, -16.5, -9.61 ]
+                 Max coordinates of atoms = [ 21.7, 18.2, 26.7 ]
+                   Number of needed cells = [ 9, 11, 3 ]
+                                ParaV.nnr = 362336
+ DONE : INIT SCF Time : 1.43628 (SEC)
+
+
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ --> #ION MOVE#         1  #ELEC ITER#         1
+ ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+          Total magnetism (Bohr mag/cell) = [ -3.33568e-11, -5.06027e-11, -1.71985e-08 ]
+       Absolute magnetism (Bohr mag/cell) = 8.18505e-08
+ Electron density deviation 0
+ ----------------------------------------------------------
+      Energy           Rydberg                 eV          
+ ----------------------------------------------------------
+  E_KohnSham     -52.4740201666       -713.9456712332      
+  E_KS(sigma->0) -52.4740201642       -713.9456711994      
+  E_Harris       -52.4740201666       -713.9456712332      
+  E_band         -11.2341630096       -152.8486291912      
+  E_one_elec     -275.0669223143      -3742.4774747977     
+  E_Hartree      140.6235786041       1913.2819421668      
+  E_xc           -13.4044314337       -182.3766459485      
+  E_Ewald        95.3737549822        1297.6265074137      
+  E_entropy(-TS) -0.0000000050        -0.0000000676        
+  E_descf        0.0000000000         0.0000000000         
+  E_localpp      -306.4663919082      -4169.6891754524     
+  E_exx          0.0000000000         0.0000000000         
+  E_Fermi        -0.0852045658        -1.1592675912        
+  E_gap(k)       0.0678226487         0.9227744764         
+ ----------------------------------------------------------
+
+ #SCF IS CONVERGED#
+ #TOTAL ENERGY# -713.94567123 eV
+ Write eigenvalues and occupations to file: OUT.ABACUS/eig_occ.txt
+
+ --------------------------------------------
+ !FINAL_ETOT_IS -713.9456712332387 eV
+ --------------------------------------------
+
+
+
+ TIME STATISTICS
+--------------------------------------------------------------------------
+   CLASS_NAME               NAME            TIME/s  CALLS   AVG/s  PER/%  
+--------------------------------------------------------------------------
+                 total                      4.94   13       0.38   100.00 
+ Driver          atomic_world               4.94   1        4.94   100.00 
+ unitcell        check_atomic_stru          0.12   1        0.12   2.39   
+ ESolver_KS_LCAO before_all_runners         0.73   1        0.73   14.79  
+ mymath          heapsort                   0.09   3        0.03   1.82   
+ PW_Basis_K      setuptransform             0.08   1        0.08   1.67   
+ Relax_Driver    relax_driver               2.58   1        2.58   52.21  
+ ESolver_KS      runner                     2.58   1        2.58   52.21  
+ ESolver_KS_LCAO before_scf                 0.57   1        0.57   11.56  
+ GintInfo        init_atoms                 0.06   1        0.06   1.12   
+ Potential       init_pot                   0.51   1        0.51   10.23  
+ Potential       cal_fixed_v                0.06   4        0.02   1.23   
+ PotLocal        cal_fixed_v                0.06   2        0.03   1.22   
+ PW_Basis_Sup    recip2real                 0.50   42       0.01   10.09  
+ PW_Basis_Sup    gathers_zero_serial        0.11   42       0.00   2.13   
+ PW_Basis_Sup    recip2real_copy_r          0.13   42       0.00   2.70   
+ Potential       cal_veff                   0.93   5        0.19   18.90  
+ H_Hartree_pw    v_hartree                  0.07   3        0.02   1.41   
+ PW_Basis_Sup    real2recip                 0.36   37       0.01   7.19   
+ PW_Basis_Sup    real2recip_copy_g          0.08   37       0.00   1.62   
+ PotXC           cal_veff                   0.86   3        0.29   17.37  
+ XC_Functional   v_xc                       0.85   3        0.28   17.30  
+ HSolverLCAO     solve                      1.07   1        1.07   21.61  
+ HamiltLCAO      updateHk                   0.73   61       0.01   14.86  
+ OperatorLCAO    init                       0.73   305      0.00   14.86  
+ Veff            contributeHR               0.70   4        0.18   14.23  
+ Gint            cal_gint_vl                0.70   4        0.18   14.23  
+ Overlap         contributeHk               0.24   61       0.00   4.93   
+ Nonlocal        contributeHR               0.25   2        0.13   5.14   
+ Nonlocal        calculate_HR               0.25   2        0.13   5.10   
+ OperatorLCAO    contributeHk               0.14   366      0.00   2.82   
+ HSolverLCAO     hamiltSolvePsiK            0.31   61       0.01   6.30   
+ ESolver_KS_LCAO after_scf                  0.50   1        0.50   10.11  
+ module_charge   atomic_rho                 0.10   1        0.10   2.03   
+ ModuleIO        ctrl_scf_lcao              0.37   1        0.37   7.54   
+ ModuleIO        write_wfc_nao              0.37   1        0.37   7.54   
+ ModuleIO        wfc_nao_write2file_complex 0.37   61       0.01   7.52   
+ ESolver_KS_LCAO after_all_runners          1.49   1        1.49   30.13  
+ ModuleIO        ctrl_runner_lcao           1.49   1        1.49   30.13  
+ ModuleIO        save_mat                   0.47   61       0.01   9.61   
+--------------------------------------------------------------------------
+
+
+ NAME-------------------------|MEMORY(MB)------------------
+                         total          219.7
+                  PW_B_K::gcar          48.19
+                    ORB::Jl(x)          24.13
+                      Chg::rho           17.8
+                 Chg::rho_save           17.8
+                     Pot::veff           17.8
+              Pot::veff_smooth           17.8
+                   PW_B_K::gk2          16.06
+            DensityMatrix::DMK          10.07
+                     Chg::rhog          8.402
+                Chg::rhog_save          8.402
+                HamiltLCAO::hR          5.564
+                 Chg::rho_core          4.449
+                 Pot::veff_fix          4.449
+                  SF::strucFac          4.201
+                    HContainer          4.043
+                HamiltLCAO::sR          3.572
+            DensityMatrix::DMR            2.8
+                Chg::rhog_core          2.101
+ -------------   < 1.0 MB has been ignored ----------------
+ ----------------------------------------------------------
+
+ Start  Time  : Fri Dec  4 08:22:07 2026
+ Finish Time  : Fri Dec  4 08:22:12 2026
+ Total  Time  : 0 h 0 mins 5 secs 

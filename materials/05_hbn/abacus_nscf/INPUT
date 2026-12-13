@@ -1,0 +1,20 @@
+INPUT_PARAMETERS
+pseudo_dir                      ../abacus_scf/
+orbital_dir                     ../abacus_scf/
+calculation                     nscf
+ntype                           2
+nbands                          44
+ecutwfc                         100
+scf_thr                         1e-8
+smearing_method                 gaussian
+smearing_sigma                  0.005
+basis_type                      lcao
+ks_solver                       scalapack_gvx
+dft_functional                  pbe
+symmetry                        -1
+nspin                           1
+init_chg                        file
+out_band                        1
+out_wfc_lcao                    1
+out_mat_xc                      1
+out_librpa_reader_version       1

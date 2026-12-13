@@ -1,0 +1,23 @@
+INPUT_PARAMETERS
+calculation         scf
+ntype               2
+nbands              154
+ecutwfc             100
+basis_type          lcao
+ks_solver           scalapack_gvx
+dft_functional      pbe
+symmetry            -1
+nspin               4
+lspinorb            1
+noncolin            0
+scf_thr             1e-7
+scf_nmax            300
+mixing_type         broyden
+mixing_beta         0.4
+mixing_gg0          1.0
+smearing_method     gaussian
+smearing_sigma      1e-4
+out_chg             1
+
+pseudo_dir                      ./
+orbital_dir                     ./

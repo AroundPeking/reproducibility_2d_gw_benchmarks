@@ -1,0 +1,456 @@
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   wqd10nbd05c13
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+Info: Local MPI proc number: 1,OpenMP thread number: 116,Total thread number: 116,Local thread limit: 256
+
+                     ▄████▄ █████▄ ▄████▄ ▄█████ ██  ██ ▄█████ 
+                     ██▄▄██ ██▄▄██ ██▄▄██ ██     ██  ██ ▀▀▀▄▄▄ 
+                     ██  ██ ██▄▄█▀ ██  ██ ▀█████ ▀████▀ █████▀ 
+
+                                                                                     
+                                v3.11.0-beta10
+
+               Atomic-orbital Based Ab-initio Computation at UStc                    
+
+                     Website: http://abacus.ustc.edu.cn/                             
+               Documentation: https://abacus.deepmodeling.com/                       
+                  Repository: https://github.com/abacusmodeling/abacus-develop       
+                              https://github.com/deepmodeling/abacus-develop         
+                      Commit: unknown
+
+ Sun Dec 13 00:42:24 2026
+ MAKE THE DIR         : OUT.ABACUS/
+ RUNNING WITH DEVICE  : CPU / AMD EPYC 9755 128-Core Processor (x2)
+ WARNING: some of potential function is set to zero cause of less than 1e-30.
+ WARNING: some of potential function is set to zero cause of less than 1e-30.
+ WARNING: some of potential function is set to zero cause of less than 1e-30.
+ WARNING: some of potential function is set to zero cause of less than 1e-30.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ Warning: the number of valence electrons in pseudopotential > 11 for Cu: [Ar] 3d10 4s1
+ Warning: the number of valence electrons in pseudopotential > 3 for In: [Kr] 4d10 5s2 5p1
+ Warning: the number of valence electrons in pseudopotential > 6 for Se: [Ar] 3d10 4s2 4p4
+ Pseudopotentials with additional electrons can yield (more) accurate outcomes, but may be less efficient.
+ If you're confident that your chosen pseudopotential is appropriate, you can safely ignore this warning.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+ UNIFORM GRID DIM     : 90 * 90 * 432
+ UNIFORM GRID DIM(BIG): 18 * 18 * 108
+ DONE(0.919795   SEC) : SETUP UNITCELL
+ DONE(0.932077   SEC) : INIT K-POINTS
+ ----------------------------------------------------------------
+ Self-consistent calculations for electrons
+ ----------------------------------------------------------------
+ SPIN    KPOINTS         PROCESSES   THREADS/PROC  THREADS/TOTAL 
+ 4       64              1           116           116           
+ ----------------------------------------------------------------
+ Use Systematically Improvable Atomic bases
+ ----------------------------------------------------------------
+ TOTAL NBASE 456
+ ELEMENT ORBITALS        NBASE       NATOM       
+ Cu      4s2p2d1f-8au    27          1           
+ In      2s2p2d1f-8au    25          1           
+ P       2s2p1d-8au      13          2           
+ Se      2s2p2d1f-8au    25          6           
+ ----------------------------------------------------------------
+ Initial plane wave basis and FFT box
+ ----------------------------------------------------------------
+ DONE(1.19339    SEC) : INIT PLANEWAVE
+ START CHARGE         : ATOMIC
+ DONE(2.1017     SEC) : CHARGE
+ DONE(2.39489    SEC) : POTENTIALS
+
+ ================================================================
+ SELF-CONSISTENT: 
+ ================================================================
+ DONE(3.51934    SEC) : INIT SCF
+ ITER   TMAGX     TMAGY     TMAGZ     AMAG        ETOT/eV          EDIFF/eV         DRHO     TIME/s
+ GV1   6.35e-05  4.29e-07  8.40e-01  1.37e+00  -2.71258037e+04   0.00000000e+00   1.6260e-01  16.07
+ GV2   7.54e-06  1.23e-05 -4.57e-03  2.37e-01  -2.71320177e+04  -6.21401643e+00   9.3695e-02  15.61
+ GV3  -2.48e-04 -3.13e-04  9.00e-05  4.33e-02  -2.71321097e+04  -9.19504867e-02   1.8914e-02  15.50
+ GV4   6.78e-05  7.07e-05 -1.69e-04  1.30e-02  -2.71322787e+04  -1.69021653e-01   1.2062e-02  15.42
+ GV5   3.18e-04  3.76e-04  2.02e-06  2.05e-02  -2.71323011e+04  -2.24120237e-02   6.6322e-03  15.57
+ GV6   2.00e-04  2.69e-04 -6.67e-06  1.46e-02  -2.71323022e+04  -1.08435454e-03   1.4988e-03  15.88
+ GV7  -7.17e-06 -1.78e-06 -3.95e-06  2.99e-03  -2.71323029e+04  -6.81084959e-04   7.2795e-04  15.48
+ GV8  -6.20e-05 -7.54e-05 -1.16e-09  3.71e-03  -2.71323029e+04  -7.16370166e-05   4.1345e-04  15.42
+ GV9  -1.67e-05 -1.54e-05  9.49e-07  1.86e-03  -2.71323030e+04  -1.09893945e-04   2.3607e-04  15.47
+ GV10  1.17e-05  1.70e-05 -2.13e-07  8.38e-04  -2.71323031e+04  -7.56094146e-05   1.5797e-04  15.44
+ GV11  6.02e-06  6.71e-06 -7.46e-07  3.83e-04  -2.71323032e+04  -6.59256104e-05   1.1609e-04  15.44
+ GV12 -2.55e-06 -3.77e-06 -2.42e-08  2.56e-04  -2.71323033e+04  -9.22852268e-05   9.0421e-05  15.33
+ GV13 -1.48e-06 -9.93e-07  2.89e-07  1.43e-04  -2.71323033e+04  -5.09232194e-05   6.7310e-05  15.58
+ GV14  3.53e-07  5.11e-07 -1.27e-08  4.48e-05  -2.71323034e+04  -4.99599226e-05   5.1586e-05  15.40
+ GV15  7.74e-07  6.63e-07 -3.99e-08  4.91e-05  -2.71323034e+04  -4.62564184e-05   3.4529e-05  15.21
+ GV16  2.20e-07  3.30e-07 -3.55e-09  1.83e-05  -2.71323035e+04  -4.78400455e-05   2.3429e-05  15.38
+ GV17 -2.67e-07 -2.33e-07 -2.08e-09  1.51e-05  -2.71323035e+04  -3.59965437e-05   1.4957e-05  15.48
+ GV18 -6.99e-08 -1.15e-07  6.26e-10  6.33e-06  -2.71323035e+04  -2.28944322e-05   9.8594e-06  15.44
+ GV19  2.66e-09  7.46e-10  3.51e-09  2.20e-06  -2.71323035e+04  -1.43141473e-05   6.4614e-06  15.42
+ GV20  4.92e-09  8.25e-09 -3.76e-09  1.33e-06  -2.71323035e+04  -9.32817579e-06   4.0607e-06  15.33
+ GV21 -2.62e-08 -2.57e-08  2.14e-09  1.62e-06  -2.71323035e+04  -3.65280976e-06   2.1456e-06  15.40
+ GV22 -4.82e-10 -4.35e-10 -6.23e-10  3.25e-07  -2.71323035e+04  -9.95695780e-07   1.2443e-06  15.76
+ GV23  4.74e-09  6.76e-09 -3.57e-10  4.47e-07  -2.71323035e+04  -9.39831957e-07   8.6787e-07  15.42
+ GV24 -2.74e-09 -3.46e-09  2.43e-10  1.79e-07  -2.71323035e+04  -4.00349153e-07   5.3654e-07  15.43
+ GV25  1.02e-11 -6.23e-10  6.09e-11  1.01e-07  -2.71323036e+04  -1.72652564e-07   3.2470e-07  15.35
+ GV26  8.05e-10  9.54e-10 -4.61e-11  7.68e-08  -2.71323036e+04  -7.06604051e-08   2.2106e-07  15.11
+ GV27 -2.11e-10 -3.30e-10  7.82e-12  2.86e-08  -2.71323036e+04  -8.80834339e-08   1.6043e-07  14.89
+ GV28  2.79e-10  3.06e-10  1.29e-12  2.49e-08  -2.71323036e+04  -4.51755131e-08   1.1063e-07  15.43
+ GV29 -1.65e-10 -1.25e-10 -2.11e-11  2.63e-08  -2.71323036e+04  -6.18653641e-08   7.7433e-08  15.04
+Auto-enlarged rpa_ccp_rmesh_times_cut from 6 to 8 (Spencer Rcut=50.1753 Bohr, min_orb_rcut=8 Bohr)
+
+On-the-Fly 2c-LRI ABF summary (eps_cut=1e-05, eta=0.003, w0=4, L_cap=6, shells=38)
+  Cu: n_ang=152, L_eff=6, nbessel=32 (12L0 6L1 5L2 5L3 3L4 2L5 1L6)
+  In: n_ang=148, L_eff=6, nbessel=32 (12L0 4L1 5L2 4L3 4L4 2L5 1L6)
+  P: n_ang=91, L_eff=4, nbessel=32 (12L0 5L1 5L2 3L3 2L4)
+  Se: n_ang=160, L_eff=6, nbessel=32 (12L0 5L1 5L2 4L3 5L4 2L5 1L6)
+
+Rotated ABFS multipole summary
+threshold for displayed zero moments = 1e-10
+Atom type 0, L 0, N 0, multipole before rotation: -7.471404412835913, multipole after rotation: 11.84329287357172
+Atom type 0, L 0, N 1, multipole before rotation: 7.11999306918527, multipole after rotation: 0
+Atom type 0, L 0, N 2, multipole before rotation: -3.38957653901989, multipole after rotation: 0
+Atom type 0, L 0, N 3, multipole before rotation: 3.350568810410806, multipole after rotation: 0
+Atom type 0, L 0, N 4, multipole before rotation: -2.575857680957518, multipole after rotation: 0
+Atom type 0, L 0, N 5, multipole before rotation: 0.987410831553785, multipole after rotation: 0
+Atom type 0, L 0, N 6, multipole before rotation: -0.8197494503953199, multipole after rotation: 0
+Atom type 0, L 0, N 7, multipole before rotation: -0.8444431970198744, multipole after rotation: 0
+Atom type 0, L 0, N 8, multipole before rotation: -0.858215427040669, multipole after rotation: 0
+Atom type 0, L 0, N 9, multipole before rotation: 1.117243232852716, multipole after rotation: 0
+Atom type 0, L 0, N 10, multipole before rotation: -0.2267155946063307, multipole after rotation: 0
+Atom type 0, L 0, N 11, multipole before rotation: -0.02445154381896965, multipole after rotation: 0
+Atom type 0, L 1, N 0, multipole before rotation: -3.726791211846002, multipole after rotation: 14.92736587065158
+Atom type 0, L 1, N 1, multipole before rotation: 10.06663110679754, multipole after rotation: 0
+Atom type 0, L 1, N 2, multipole before rotation: -6.047552900159069, multipole after rotation: 0
+Atom type 0, L 1, N 3, multipole before rotation: 6.678867589066217, multipole after rotation: 0
+Atom type 0, L 1, N 4, multipole before rotation: 5.105284435560783, multipole after rotation: 0
+Atom type 0, L 1, N 5, multipole before rotation: -0.5967576884937918, multipole after rotation: 0
+Atom type 0, L 2, N 0, multipole before rotation: -8.388534843934691, multipole after rotation: 48.45286778061545
+Atom type 0, L 2, N 1, multipole before rotation: 24.2385018737715, multipole after rotation: 0
+Atom type 0, L 2, N 2, multipole before rotation: 23.34988759510667, multipole after rotation: 0
+Atom type 0, L 2, N 3, multipole before rotation: -31.31312604751051, multipole after rotation: 0
+Atom type 0, L 2, N 4, multipole before rotation: -12.80932444282969, multipole after rotation: 0
+Atom type 0, L 3, N 0, multipole before rotation: 23.49783894755689, multipole after rotation: 179.3100961750429
+Atom type 0, L 3, N 1, multipole before rotation: -79.95998021058591, multipole after rotation: 0
+Atom type 0, L 3, N 2, multipole before rotation: -79.21770848265523, multipole after rotation: 0
+Atom type 0, L 3, N 3, multipole before rotation: -136.2404477825638, multipole after rotation: 0
+Atom type 0, L 3, N 4, multipole before rotation: -19.22131032432663, multipole after rotation: 0
+Atom type 0, L 4, N 0, multipole before rotation: -157.9967696261604, multipole after rotation: 364.3372116417357
+Atom type 0, L 4, N 1, multipole before rotation: 202.3868288104992, multipole after rotation: 0
+Atom type 0, L 4, N 2, multipole before rotation: 258.4921586791419, multipole after rotation: 0
+Atom type 0, L 5, N 0, multipole before rotation: 842.6242539589975, multipole after rotation: 913.7004635105864
+Atom type 0, L 5, N 1, multipole before rotation: 353.3170016564486, multipole after rotation: 0
+Atom type 0, L 6, N 0, multipole before rotation: 1919.657360731258, multipole after rotation: 1919.657360731258
+Atom type 1, L 0, N 0, multipole before rotation: 9.120280114774255, multipole after rotation: 12.45364113964601
+Atom type 1, L 0, N 1, multipole before rotation: -5.034766914182456, multipole after rotation: 0
+Atom type 1, L 0, N 2, multipole before rotation: -5.70929614724982, multipole after rotation: 0
+Atom type 1, L 0, N 3, multipole before rotation: -1.605984680322603, multipole after rotation: 0
+Atom type 1, L 0, N 4, multipole before rotation: 1.827498295063789, multipole after rotation: 0
+Atom type 1, L 0, N 5, multipole before rotation: 2.549331470594776, multipole after rotation: 0
+Atom type 1, L 0, N 6, multipole before rotation: 0.8963554422651073, multipole after rotation: 0
+Atom type 1, L 0, N 7, multipole before rotation: 0.7247976525713834, multipole after rotation: 0
+Atom type 1, L 0, N 8, multipole before rotation: -0.07448113662390789, multipole after rotation: 0
+Atom type 1, L 0, N 9, multipole before rotation: -0.4584570231701253, multipole after rotation: 0
+Atom type 1, L 0, N 10, multipole before rotation: 0.07706985689408029, multipole after rotation: 0
+Atom type 1, L 0, N 11, multipole before rotation: -0.01566417671523129, multipole after rotation: 0
+Atom type 1, L 1, N 0, multipole before rotation: 8.112272345236123, multipole after rotation: 14.76170586157665
+Atom type 1, L 1, N 1, multipole before rotation: 8.058107301861146, multipole after rotation: 0
+Atom type 1, L 1, N 2, multipole before rotation: -8.66601272759239, multipole after rotation: 0
+Atom type 1, L 1, N 3, multipole before rotation: -3.473633178290791, multipole after rotation: 0
+Atom type 1, L 2, N 0, multipole before rotation: 14.29390183925735, multipole after rotation: 47.67440637424244
+Atom type 1, L 2, N 1, multipole before rotation: -9.738314325314688, multipole after rotation: 0
+Atom type 1, L 2, N 2, multipole before rotation: -36.39830693833786, multipole after rotation: 0
+Atom type 1, L 2, N 3, multipole before rotation: -22.9468058103214, multipole after rotation: 0
+Atom type 1, L 2, N 4, multipole before rotation: 11.05920352346409, multipole after rotation: 0
+Atom type 1, L 3, N 0, multipole before rotation: 35.67902303373015, multipole after rotation: 235.884530557101
+Atom type 1, L 3, N 1, multipole before rotation: -40.84684563988534, multipole after rotation: 0
+Atom type 1, L 3, N 2, multipole before rotation: 108.8099467021793, multipole after rotation: 0
+Atom type 1, L 3, N 3, multipole before rotation: 202.139678864499, multipole after rotation: 0
+Atom type 1, L 4, N 0, multipole before rotation: -135.1759404635449, multipole after rotation: 882.3622640945478
+Atom type 1, L 4, N 1, multipole before rotation: 36.46112568587234, multipole after rotation: 0
+Atom type 1, L 4, N 2, multipole before rotation: -391.7020048468484, multipole after rotation: 0
+Atom type 1, L 4, N 3, multipole before rotation: -778.1585673437844, multipole after rotation: 0
+Atom type 1, L 5, N 0, multipole before rotation: -222.6689476354242, multipole after rotation: 259.1009917457629
+Atom type 1, L 5, N 1, multipole before rotation: -132.4834468247662, multipole after rotation: 0
+Atom type 1, L 6, N 0, multipole before rotation: 782.4982062480459, multipole after rotation: 782.4982062480459
+Atom type 2, L 0, N 0, multipole before rotation: -8.634059868764611, multipole after rotation: 12.08798100218647
+Atom type 2, L 0, N 1, multipole before rotation: 6.821382530423244, multipole after rotation: 0
+Atom type 2, L 0, N 2, multipole before rotation: -2.856579669861496, multipole after rotation: 0
+Atom type 2, L 0, N 3, multipole before rotation: -1.224489407217601, multipole after rotation: 0
+Atom type 2, L 0, N 4, multipole before rotation: -3.097913851212738, multipole after rotation: 0
+Atom type 2, L 0, N 5, multipole before rotation: 1.574377845327747, multipole after rotation: 0
+Atom type 2, L 0, N 6, multipole before rotation: 1.440233742159013, multipole after rotation: 0
+Atom type 2, L 0, N 7, multipole before rotation: -0.6800812776346792, multipole after rotation: 0
+Atom type 2, L 0, N 8, multipole before rotation: -0.6436735777526591, multipole after rotation: 0
+Atom type 2, L 0, N 9, multipole before rotation: -0.2824444941327359, multipole after rotation: 0
+Atom type 2, L 0, N 10, multipole before rotation: -0.2226003980981691, multipole after rotation: 0
+Atom type 2, L 0, N 11, multipole before rotation: 0.4748183199481605, multipole after rotation: 0
+Atom type 2, L 1, N 0, multipole before rotation: 6.194671826082769, multipole after rotation: 17.89070966115066
+Atom type 2, L 1, N 1, multipole before rotation: 11.58538565698562, multipole after rotation: 0
+Atom type 2, L 1, N 2, multipole before rotation: 9.089890544188071, multipole after rotation: 0
+Atom type 2, L 1, N 3, multipole before rotation: 1.022930227799826, multipole after rotation: 0
+Atom type 2, L 1, N 4, multipole before rotation: 7.988108409966107, multipole after rotation: 0
+Atom type 2, L 2, N 0, multipole before rotation: -10.29694498980055, multipole after rotation: 60.49144039903029
+Atom type 2, L 2, N 1, multipole before rotation: -33.87263165414274, multipole after rotation: 0
+Atom type 2, L 2, N 2, multipole before rotation: -34.45532283415961, multipole after rotation: 0
+Atom type 2, L 2, N 3, multipole before rotation: 24.18904916926656, multipole after rotation: 0
+Atom type 2, L 2, N 4, multipole before rotation: -25.17047355394544, multipole after rotation: 0
+Atom type 2, L 3, N 0, multipole before rotation: 10.02105798212417, multipole after rotation: 164.4261014500506
+Atom type 2, L 3, N 1, multipole before rotation: -78.86342737676023, multipole after rotation: 0
+Atom type 2, L 3, N 2, multipole before rotation: 143.9308203873365, multipole after rotation: 0
+Atom type 2, L 4, N 0, multipole before rotation: 75.81543322579104, multipole after rotation: 342.618113790267
+Atom type 2, L 4, N 1, multipole before rotation: -334.1245156853744, multipole after rotation: 0
+Atom type 3, L 0, N 0, multipole before rotation: -7.963267285650333, multipole after rotation: 11.94919136512358
+Atom type 3, L 0, N 1, multipole before rotation: 5.047694499059136, multipole after rotation: 0
+Atom type 3, L 0, N 2, multipole before rotation: -5.716538282288077, multipole after rotation: 0
+Atom type 3, L 0, N 3, multipole before rotation: 2.422807450565963, multipole after rotation: 0
+Atom type 3, L 0, N 4, multipole before rotation: 1.598211704396635, multipole after rotation: 0
+Atom type 3, L 0, N 5, multipole before rotation: -2.832436826903999, multipole after rotation: 0
+Atom type 3, L 0, N 6, multipole before rotation: -1.753616675088842, multipole after rotation: 0
+Atom type 3, L 0, N 7, multipole before rotation: 1.064955040854055, multipole after rotation: 0
+Atom type 3, L 0, N 8, multipole before rotation: 0.6924851446960072, multipole after rotation: 0
+Atom type 3, L 0, N 9, multipole before rotation: 0.1874430106150888, multipole after rotation: 0
+Atom type 3, L 0, N 10, multipole before rotation: 0.1437868669383002, multipole after rotation: 0
+Atom type 3, L 0, N 11, multipole before rotation: 0.1410597490450868, multipole after rotation: 0
+Atom type 3, L 1, N 0, multipole before rotation: -6.595702828776137, multipole after rotation: 16.60674342902742
+Atom type 3, L 1, N 1, multipole before rotation: 7.632794939780183, multipole after rotation: 0
+Atom type 3, L 1, N 2, multipole before rotation: 9.532236817048572, multipole after rotation: 0
+Atom type 3, L 1, N 3, multipole before rotation: 6.680004653751247, multipole after rotation: 0
+Atom type 3, L 1, N 4, multipole before rotation: -6.207662362665296, multipole after rotation: 0
+Atom type 3, L 2, N 0, multipole before rotation: 9.69197718388075, multipole after rotation: 38.21914329157519
+Atom type 3, L 2, N 1, multipole before rotation: 7.413032326063955, multipole after rotation: 0
+Atom type 3, L 2, N 2, multipole before rotation: 24.25658098545135, multipole after rotation: 0
+Atom type 3, L 2, N 3, multipole before rotation: -24.7805854117925, multipole after rotation: 0
+Atom type 3, L 2, N 4, multipole before rotation: 10.45735671605969, multipole after rotation: 0
+Atom type 3, L 3, N 0, multipole before rotation: 20.54987404082858, multipole after rotation: 170.4364375646833
+Atom type 3, L 3, N 1, multipole before rotation: -26.5725063915566, multipole after rotation: 0
+Atom type 3, L 3, N 2, multipole before rotation: -64.06719860630756, multipole after rotation: 0
+Atom type 3, L 3, N 3, multipole before rotation: -154.3229661892775, multipole after rotation: 0
+Atom type 3, L 4, N 0, multipole before rotation: -57.74431348988543, multipole after rotation: 831.9384103317776
+Atom type 3, L 4, N 1, multipole before rotation: 34.1397073409842, multipole after rotation: 0
+Atom type 3, L 4, N 2, multipole before rotation: 46.88948029384832, multipole after rotation: 0
+Atom type 3, L 4, N 3, multipole before rotation: 287.307782542385, multipole after rotation: 0
+Atom type 3, L 4, N 4, multipole before rotation: -776.4516777984122, multipole after rotation: 0
+Atom type 3, L 5, N 0, multipole before rotation: -19.85043979802357, multipole after rotation: 20.50389130624652
+Atom type 3, L 5, N 1, multipole before rotation: -5.135133739583968, multipole after rotation: 0
+Atom type 3, L 6, N 0, multipole before rotation: 994.7988856615092, multipole after rotation: 994.7988856615092
+Use rpa_ccp_rmesh_times=8 to calculate cut Coulomb
+EXX cal_Hs timing summary: full = 51.939060737 s
+KS eigenvector writer: binary v1 MPI-IO, bounded pack buffer, file OUT.librpa/KS_eigenvector_0.dat
+rpa_pca_threshold: 10
+rpa_ccp_rmesh_times_cut: 8
+rpa_ccp_rmesh_times_ewald: 3
+rpa_lcao_exx(Ha): -80.094946247808295
+etxc(Ha): -192.596672050984409
+etot(Ha): -997.093407129975276
+Etot_without_rpa(Ha): -884.591681326799176
+
+On-the-Fly 2c-LRI ABF summary (eps_cut=0.000010000000000, eta=0.003000000000000, w0=4.000000000000000, L_cap=6, shells=38)
+  Cu: n_ang=152, L_eff=6, nbessel=32 (12L0 6L1 5L2 5L3 3L4 2L5 1L6)
+  In: n_ang=148, L_eff=6, nbessel=32 (12L0 4L1 5L2 4L3 4L4 2L5 1L6)
+  P: n_ang=91, L_eff=4, nbessel=32 (12L0 5L1 5L2 3L3 2L4)
+  Se: n_ang=160, L_eff=6, nbessel=32 (12L0 5L1 5L2 4L3 5L4 2L5 1L6)
+
+Rotated ABFS multipole summary
+threshold for displayed zero moments = 0.000000000100000
+Atom type 0, L 0, N 0, multipole before rotation: -7.4714044128359127, multipole after rotation: 11.8432928735717233
+Atom type 0, L 0, N 1, multipole before rotation: 7.1199930691852700, multipole after rotation: 0.0000000000000000
+Atom type 0, L 0, N 2, multipole before rotation: -3.3895765390198895, multipole after rotation: 0.0000000000000000
+Atom type 0, L 0, N 3, multipole before rotation: 3.3505688104108065, multipole after rotation: 0.0000000000000000
+Atom type 0, L 0, N 4, multipole before rotation: -2.5758576809575175, multipole after rotation: 0.0000000000000000
+Atom type 0, L 0, N 5, multipole before rotation: 0.9874108315537850, multipole after rotation: 0.0000000000000000
+Atom type 0, L 0, N 6, multipole before rotation: -0.8197494503953199, multipole after rotation: 0.0000000000000000
+Atom type 0, L 0, N 7, multipole before rotation: -0.8444431970198744, multipole after rotation: 0.0000000000000000
+Atom type 0, L 0, N 8, multipole before rotation: -0.8582154270406690, multipole after rotation: 0.0000000000000000
+Atom type 0, L 0, N 9, multipole before rotation: 1.1172432328527158, multipole after rotation: 0.0000000000000000
+Atom type 0, L 0, N 10, multipole before rotation: -0.2267155946063307, multipole after rotation: 0.0000000000000000
+Atom type 0, L 0, N 11, multipole before rotation: -0.0244515438189697, multipole after rotation: 0.0000000000000000
+Atom type 0, L 1, N 0, multipole before rotation: -3.7267912118460020, multipole after rotation: 14.9273658706515828
+Atom type 0, L 1, N 1, multipole before rotation: 10.0666311067975442, multipole after rotation: 0.0000000000000000
+Atom type 0, L 1, N 2, multipole before rotation: -6.0475529001590687, multipole after rotation: 0.0000000000000000
+Atom type 0, L 1, N 3, multipole before rotation: 6.6788675890662175, multipole after rotation: 0.0000000000000000
+Atom type 0, L 1, N 4, multipole before rotation: 5.1052844355607832, multipole after rotation: 0.0000000000000000
+Atom type 0, L 1, N 5, multipole before rotation: -0.5967576884937918, multipole after rotation: 0.0000000000000000
+Atom type 0, L 2, N 0, multipole before rotation: -8.3885348439346910, multipole after rotation: 48.4528677806154491
+Atom type 0, L 2, N 1, multipole before rotation: 24.2385018737715008, multipole after rotation: 0.0000000000000000
+Atom type 0, L 2, N 2, multipole before rotation: 23.3498875951066687, multipole after rotation: 0.0000000000000000
+Atom type 0, L 2, N 3, multipole before rotation: -31.3131260475105115, multipole after rotation: 0.0000000000000000
+Atom type 0, L 2, N 4, multipole before rotation: -12.8093244428296931, multipole after rotation: 0.0000000000000000
+Atom type 0, L 3, N 0, multipole before rotation: 23.4978389475568861, multipole after rotation: 179.3100961750429008
+Atom type 0, L 3, N 1, multipole before rotation: -79.9599802105859112, multipole after rotation: 0.0000000000000000
+Atom type 0, L 3, N 2, multipole before rotation: -79.2177084826552260, multipole after rotation: 0.0000000000000000
+Atom type 0, L 3, N 3, multipole before rotation: -136.2404477825638480, multipole after rotation: 0.0000000000000000
+Atom type 0, L 3, N 4, multipole before rotation: -19.2213103243266339, multipole after rotation: 0.0000000000000000
+Atom type 0, L 4, N 0, multipole before rotation: -157.9967696261604146, multipole after rotation: 364.3372116417357347
+Atom type 0, L 4, N 1, multipole before rotation: 202.3868288104991677, multipole after rotation: 0.0000000000000000
+Atom type 0, L 4, N 2, multipole before rotation: 258.4921586791418804, multipole after rotation: 0.0000000000000000
+Atom type 0, L 5, N 0, multipole before rotation: 842.6242539589975422, multipole after rotation: 913.7004635105863599
+Atom type 0, L 5, N 1, multipole before rotation: 353.3170016564486104, multipole after rotation: 0.0000000000000000
+Atom type 0, L 6, N 0, multipole before rotation: 1919.6573607312575405, multipole after rotation: 1919.6573607312575405
+Atom type 1, L 0, N 0, multipole before rotation: 9.1202801147742552, multipole after rotation: 12.4536411396460061
+Atom type 1, L 0, N 1, multipole before rotation: -5.0347669141824563, multipole after rotation: 0.0000000000000000
+Atom type 1, L 0, N 2, multipole before rotation: -5.7092961472498205, multipole after rotation: 0.0000000000000000
+Atom type 1, L 0, N 3, multipole before rotation: -1.6059846803226032, multipole after rotation: 0.0000000000000000
+Atom type 1, L 0, N 4, multipole before rotation: 1.8274982950637890, multipole after rotation: 0.0000000000000000
+Atom type 1, L 0, N 5, multipole before rotation: 2.5493314705947761, multipole after rotation: 0.0000000000000000
+Atom type 1, L 0, N 6, multipole before rotation: 0.8963554422651073, multipole after rotation: 0.0000000000000000
+Atom type 1, L 0, N 7, multipole before rotation: 0.7247976525713834, multipole after rotation: 0.0000000000000000
+Atom type 1, L 0, N 8, multipole before rotation: -0.0744811366239079, multipole after rotation: 0.0000000000000000
+Atom type 1, L 0, N 9, multipole before rotation: -0.4584570231701253, multipole after rotation: 0.0000000000000000
+Atom type 1, L 0, N 10, multipole before rotation: 0.0770698568940803, multipole after rotation: 0.0000000000000000
+Atom type 1, L 0, N 11, multipole before rotation: -0.0156641767152313, multipole after rotation: 0.0000000000000000
+Atom type 1, L 1, N 0, multipole before rotation: 8.1122723452361232, multipole after rotation: 14.7617058615766545
+Atom type 1, L 1, N 1, multipole before rotation: 8.0581073018611455, multipole after rotation: 0.0000000000000000
+Atom type 1, L 1, N 2, multipole before rotation: -8.6660127275923902, multipole after rotation: 0.0000000000000000
+Atom type 1, L 1, N 3, multipole before rotation: -3.4736331782907914, multipole after rotation: 0.0000000000000000
+Atom type 1, L 2, N 0, multipole before rotation: 14.2939018392573516, multipole after rotation: 47.6744063742424373
+Atom type 1, L 2, N 1, multipole before rotation: -9.7383143253146880, multipole after rotation: 0.0000000000000000
+Atom type 1, L 2, N 2, multipole before rotation: -36.3983069383378606, multipole after rotation: 0.0000000000000000
+Atom type 1, L 2, N 3, multipole before rotation: -22.9468058103213970, multipole after rotation: 0.0000000000000000
+Atom type 1, L 2, N 4, multipole before rotation: 11.0592035234640864, multipole after rotation: 0.0000000000000000
+Atom type 1, L 3, N 0, multipole before rotation: 35.6790230337301537, multipole after rotation: 235.8845305571010158
+Atom type 1, L 3, N 1, multipole before rotation: -40.8468456398853448, multipole after rotation: 0.0000000000000000
+Atom type 1, L 3, N 2, multipole before rotation: 108.8099467021792606, multipole after rotation: 0.0000000000000000
+Atom type 1, L 3, N 3, multipole before rotation: 202.1396788644989613, multipole after rotation: 0.0000000000000000
+Atom type 1, L 4, N 0, multipole before rotation: -135.1759404635448902, multipole after rotation: 882.3622640945477542
+Atom type 1, L 4, N 1, multipole before rotation: 36.4611256858723394, multipole after rotation: 0.0000000000000000
+Atom type 1, L 4, N 2, multipole before rotation: -391.7020048468484106, multipole after rotation: 0.0000000000000000
+Atom type 1, L 4, N 3, multipole before rotation: -778.1585673437843980, multipole after rotation: 0.0000000000000000
+Atom type 1, L 5, N 0, multipole before rotation: -222.6689476354241606, multipole after rotation: 259.1009917457628831
+Atom type 1, L 5, N 1, multipole before rotation: -132.4834468247661619, multipole after rotation: 0.0000000000000000
+Atom type 1, L 6, N 0, multipole before rotation: 782.4982062480459035, multipole after rotation: 782.4982062480459035
+Atom type 2, L 0, N 0, multipole before rotation: -8.6340598687646111, multipole after rotation: 12.0879810021864689
+Atom type 2, L 0, N 1, multipole before rotation: 6.8213825304232438, multipole after rotation: 0.0000000000000000
+Atom type 2, L 0, N 2, multipole before rotation: -2.8565796698614960, multipole after rotation: 0.0000000000000000
+Atom type 2, L 0, N 3, multipole before rotation: -1.2244894072176009, multipole after rotation: 0.0000000000000000
+Atom type 2, L 0, N 4, multipole before rotation: -3.0979138512127382, multipole after rotation: 0.0000000000000000
+Atom type 2, L 0, N 5, multipole before rotation: 1.5743778453277468, multipole after rotation: 0.0000000000000000
+Atom type 2, L 0, N 6, multipole before rotation: 1.4402337421590126, multipole after rotation: 0.0000000000000000
+Atom type 2, L 0, N 7, multipole before rotation: -0.6800812776346792, multipole after rotation: 0.0000000000000000
+Atom type 2, L 0, N 8, multipole before rotation: -0.6436735777526591, multipole after rotation: 0.0000000000000000
+Atom type 2, L 0, N 9, multipole before rotation: -0.2824444941327359, multipole after rotation: 0.0000000000000000
+Atom type 2, L 0, N 10, multipole before rotation: -0.2226003980981691, multipole after rotation: 0.0000000000000000
+Atom type 2, L 0, N 11, multipole before rotation: 0.4748183199481605, multipole after rotation: 0.0000000000000000
+Atom type 2, L 1, N 0, multipole before rotation: 6.1946718260827689, multipole after rotation: 17.8907096611506553
+Atom type 2, L 1, N 1, multipole before rotation: 11.5853856569856237, multipole after rotation: 0.0000000000000000
+Atom type 2, L 1, N 2, multipole before rotation: 9.0898905441880711, multipole after rotation: 0.0000000000000000
+Atom type 2, L 1, N 3, multipole before rotation: 1.0229302277998260, multipole after rotation: 0.0000000000000000
+Atom type 2, L 1, N 4, multipole before rotation: 7.9881084099661068, multipole after rotation: 0.0000000000000000
+Atom type 2, L 2, N 0, multipole before rotation: -10.2969449898005543, multipole after rotation: 60.4914403990302887
+Atom type 2, L 2, N 1, multipole before rotation: -33.8726316541427437, multipole after rotation: 0.0000000000000000
+Atom type 2, L 2, N 2, multipole before rotation: -34.4553228341596096, multipole after rotation: 0.0000000000000000
+Atom type 2, L 2, N 3, multipole before rotation: 24.1890491692665570, multipole after rotation: 0.0000000000000000
+Atom type 2, L 2, N 4, multipole before rotation: -25.1704735539454418, multipole after rotation: 0.0000000000000000
+Atom type 2, L 3, N 0, multipole before rotation: 10.0210579821241748, multipole after rotation: 164.4261014500506235
+Atom type 2, L 3, N 1, multipole before rotation: -78.8634273767602281, multipole after rotation: 0.0000000000000000
+Atom type 2, L 3, N 2, multipole before rotation: 143.9308203873364675, multipole after rotation: 0.0000000000000000
+Atom type 2, L 4, N 0, multipole before rotation: 75.8154332257910397, multipole after rotation: 342.6181137902670457
+Atom type 2, L 4, N 1, multipole before rotation: -334.1245156853744334, multipole after rotation: 0.0000000000000000
+Atom type 3, L 0, N 0, multipole before rotation: -7.9632672856503328, multipole after rotation: 11.9491913651235784
+Atom type 3, L 0, N 1, multipole before rotation: 5.0476944990591361, multipole after rotation: 0.0000000000000000
+Atom type 3, L 0, N 2, multipole before rotation: -5.7165382822880773, multipole after rotation: 0.0000000000000000
+Atom type 3, L 0, N 3, multipole before rotation: 2.4228074505659634, multipole after rotation: 0.0000000000000000
+Atom type 3, L 0, N 4, multipole before rotation: 1.5982117043966353, multipole after rotation: 0.0000000000000000
+Atom type 3, L 0, N 5, multipole before rotation: -2.8324368269039990, multipole after rotation: 0.0000000000000000
+Atom type 3, L 0, N 6, multipole before rotation: -1.7536166750888424, multipole after rotation: 0.0000000000000000
+Atom type 3, L 0, N 7, multipole before rotation: 1.0649550408540553, multipole after rotation: 0.0000000000000000
+Atom type 3, L 0, N 8, multipole before rotation: 0.6924851446960072, multipole after rotation: 0.0000000000000000
+Atom type 3, L 0, N 9, multipole before rotation: 0.1874430106150888, multipole after rotation: 0.0000000000000000
+Atom type 3, L 0, N 10, multipole before rotation: 0.1437868669383002, multipole after rotation: 0.0000000000000000
+Atom type 3, L 0, N 11, multipole before rotation: 0.1410597490450868, multipole after rotation: 0.0000000000000000
+Atom type 3, L 1, N 0, multipole before rotation: -6.5957028287761368, multipole after rotation: 16.6067434290274214
+Atom type 3, L 1, N 1, multipole before rotation: 7.6327949397801831, multipole after rotation: 0.0000000000000000
+Atom type 3, L 1, N 2, multipole before rotation: 9.5322368170485721, multipole after rotation: 0.0000000000000000
+Atom type 3, L 1, N 3, multipole before rotation: 6.6800046537512472, multipole after rotation: 0.0000000000000000
+Atom type 3, L 1, N 4, multipole before rotation: -6.2076623626652960, multipole after rotation: 0.0000000000000000
+Atom type 3, L 2, N 0, multipole before rotation: 9.6919771838807502, multipole after rotation: 38.2191432915751932
+Atom type 3, L 2, N 1, multipole before rotation: 7.4130323260639548, multipole after rotation: 0.0000000000000000
+Atom type 3, L 2, N 2, multipole before rotation: 24.2565809854513503, multipole after rotation: 0.0000000000000000
+Atom type 3, L 2, N 3, multipole before rotation: -24.7805854117925008, multipole after rotation: 0.0000000000000000
+Atom type 3, L 2, N 4, multipole before rotation: 10.4573567160596941, multipole after rotation: 0.0000000000000000
+Atom type 3, L 3, N 0, multipole before rotation: 20.5498740408285805, multipole after rotation: 170.4364375646833025
+Atom type 3, L 3, N 1, multipole before rotation: -26.5725063915565975, multipole after rotation: 0.0000000000000000
+Atom type 3, L 3, N 2, multipole before rotation: -64.0671986063075565, multipole after rotation: 0.0000000000000000
+Atom type 3, L 3, N 3, multipole before rotation: -154.3229661892775368, multipole after rotation: 0.0000000000000000
+Atom type 3, L 4, N 0, multipole before rotation: -57.7443134898854282, multipole after rotation: 831.9384103317776180
+Atom type 3, L 4, N 1, multipole before rotation: 34.1397073409841951, multipole after rotation: 0.0000000000000000
+Atom type 3, L 4, N 2, multipole before rotation: 46.8894802938483153, multipole after rotation: 0.0000000000000000
+Atom type 3, L 4, N 3, multipole before rotation: 287.3077825423850413, multipole after rotation: 0.0000000000000000
+Atom type 3, L 4, N 4, multipole before rotation: -776.4516777984122200, multipole after rotation: 0.0000000000000000
+Atom type 3, L 5, N 0, multipole before rotation: -19.8504397980235687, multipole after rotation: 20.5038913062465227
+Atom type 3, L 5, N 1, multipole before rotation: -5.1351337395839680, multipole after rotation: 0.0000000000000000
+Atom type 3, L 6, N 0, multipole before rotation: 994.7988856615091890, multipole after rotation: 994.7988856615091890
+ DONE(679.7186948759999723 SEC) : exx_cut_coulomb->init
+ DONE(737.3250839409998889 SEC) : cal_large_Vs start
+ DONE(738.3926890929998308 SEC) : cal_large_Vs end
+ DONE(739.1088980979998269 SEC) : cal_large_Cs
+ DONE(740.0152612959998351 SEC) : out_large_Cs
+Ewald short-range tail:
+  mode: enlarge
+  lambda: 1.000000000000e+00
+  full-range source: exx_ccp_rmesh_times=3.000000000000e+00
+  exact radial mesh factor: 3.000000000000e+00
+  production period: 9 9 3
+  probe period: 11 11 3
+  production blocks: 586
+  shell blocks: 12000
+  max |Vbare-Vgauss|_F: 0.000000000000e+00
+  sum |Vbare-Vgauss|_F: 0.000000000000e+00
+  relative max: 0.000000000000e+00
+  relative sum: 0.000000000000e+00
+  max Hermitian residual: 0.000000000000e+00
+  worst I,J,R: 0 0 0 0 0
+  worst distance/bare/Gaussian: 0.000000000000e+00 0.000000000000e+00 0.000000000000e+00
+  coverage complete: true
+  expansion: 0
+  decision: accepted
+Wrote strict 2D Coulomb head normalization to OUT.librpa/librpa_2d_coulomb_head.txt: A_lambda=872.28939079363544806, sheet_to_raw_scale=11.78257901952815700
+
+ TIME STATISTICS
+-----------------------------------------------------------------------
+   CLASS_NAME            NAME          TIME/s   CALLS    AVG/s  PER/%  
+-----------------------------------------------------------------------
+                 total                 1090.29 23       47.40   100.00 
+ Driver          atomic_world          1090.29 1        1090.29 100.00 
+ NOrbital_Lm     extra_uniform         19.10   166058   0.00    1.75   
+ Relax_Driver    relax_driver          1078.82 1        1078.82 98.95  
+ ESolver_KS      runner                1078.82 1        1078.82 98.95  
+ Potential       cal_veff              20.47   31       0.66    1.88   
+ PotXC           cal_veff              17.09   31       0.55    1.57   
+ XC_Functional   v_xc                  16.91   31       0.55    1.55   
+ HSolverLCAO     solve                 419.25  29       14.46   38.45  
+ HSolverLCAO     hamiltSolvePsiK       382.91  1856     0.21    35.12  
+ elecstate       dm_from_psi           26.44   29       0.91    2.43   
+ dmk_from_psi    pzgemm                26.25   1856     0.01    2.41   
+ ESolver_KS_LCAO after_scf             630.00  1        630.00  57.78  
+ ModuleIO        ctrl_scf_lcao         627.00  1        627.00  57.51  
+ Center2_Orb     cal_ST_Phi12_R        187.68  499778   0.00    17.21  
+ RPA_LRI         postSCF               622.68  1        622.68  57.11  
+ RPA_LRI         cal_postSCF_exx       143.33  1        143.33  13.15  
+ OTF_2cLRI       generate_abfs         35.67   2        17.84   3.27   
+ Exx_LRI         init_spencer          116.16  2        58.08   10.65  
+ LRI_CV          set_orbitals          219.89  5        43.98   20.17  
+ Matrix_Orbs11   init_radial_table     127.68  7        18.24   11.71  
+ Matrix_Orbs21   init_radial_table     102.51  4        25.63   9.40   
+ RPA_LRI         output_cut_coulomb_cs 15.30   1        15.30   1.40   
+ RPA_LRI         out_coulomb_k_v1      20.33   2        10.17   1.86   
+ Exx_LRI         cal_exx_elec          52.14   1        52.14   4.78   
+ RPA_LRI         cal_large_Cs          137.22  1        137.22  12.59  
+ RPA_LRI         out_abfs_overlap_v1   218.54  1        218.54  20.04  
+ RPA_LRI         inverse_olp           141.92  1        141.92  13.02  
+ RPA_LRI         output_ewald_coulomb  107.03  1        107.03  9.82   
+ Exx_LRI         init                  49.89   1        49.89   4.58   
+ Exx_LRI         cal_ewald_coulomb     45.33   1        45.33   4.16   
+ Ewald_Vq        cal_Vs                42.99   1        42.99   3.94   
+ Ewald_Vq        cal_Vq                42.83   1        42.83   3.93   
+ Ewald_Vq        set_Vq_dVq            42.72   1        42.72   3.92   
+ Ewald_Vq        cal_Vq_gauss          37.22   1        37.22   3.41   
+ Ewald_Vq        set_Vq_dVq_gauss      37.15   1        37.15   3.41   
+ Gaussian_Abfs   get_Vq_2d             36.56   54       0.68    3.35   
+-----------------------------------------------------------------------
+
+
+ START  Time  : Sun Dec 13 00:42:24 2026
+ FINISH Time  : Sun Dec 13 01:00:34 2026
+ TOTAL  Time  : 1090
+ SEE INFORMATION IN : OUT.ABACUS/

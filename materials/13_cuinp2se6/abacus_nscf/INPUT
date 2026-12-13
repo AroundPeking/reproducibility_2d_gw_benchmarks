@@ -1,0 +1,32 @@
+INPUT_PARAMETERS
+pseudo_dir                      ../abacus_scf/
+orbital_dir                     ../abacus_scf/
+latname                         user_defined_lattice
+calculation                     nscf
+ntype                           4
+nbands                          456
+ecutwfc                         110
+scf_thr                         1e-7
+scf_nmax                        100
+smearing_method                 gaussian
+smearing_sigma                  0.01
+basis_type                      lcao
+ks_solver                       scalapack_gvx
+dft_functional                  pbe
+symmetry                        -1
+nspin                           4
+lspinorb                        1
+noncolin                        0
+init_chg                        file
+out_eband_terms                 1
+out_mat_xc                      1
+out_wfc_lcao                    1
+out_librpa_reader_version       1
+
+# Bengtsson dipole correction (consistent with SCF)
+efield_flag                     1
+dip_cor_flag                    1
+efield_dir                      2
+efield_pos_max                  0.0
+efield_pos_dec                  0.1
+efield_amp                      0.0
